@@ -1,0 +1,17 @@
+{
+  "claim_id": "CLM-SAMPLE-003",
+  "claim_summary": "Carol Davis - Equipment - Dell Laptop, $1800 USD",
+  "decision": {
+    "decision": "APPROVED",
+    "approved_amount": 1800.0,
+    "rejection_reason": null,
+    "policy_article": "equipment.md - Computers & Peripherals",
+    "escalation_target": null,
+    "flags": [
+      "Within laptop limit",
+      "Manager approval available",
+      "Home office equipment"
+    ],
+    "message_to_employee": "Your equipment expense has been approved. We've reimbursed $1,800.00 for your Dell laptop on 2024-11-25. This is within our laptop limit and appropriate for remote work. Payment will be processed within 5 business days."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-SAMPLE-005",
+  "claim_summary": "Emily Chen - Meals - Coffee & Pastry, $8.50 USD",
+  "decision": {
+    "decision": "APPROVED",
+    "approved_amount": 8.5,
+    "rejection_reason": null,
+    "policy_article": "meals.md - Coffee & Snacks",
+    "escalation_target": null,
+    "flags": [
+      "No receipt required",
+      "Within coffee limit"
+    ],
+    "message_to_employee": "Your coffee expense has been approved. We've reimbursed $8.50 for coffee and pastry on 2024-11-29. This is within our per-occurrence snack limit. Payment will be processed within 5 business days."
+  }
+}

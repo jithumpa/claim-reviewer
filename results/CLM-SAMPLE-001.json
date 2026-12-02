@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-SAMPLE-001",
+  "claim_summary": "Alice Johnson - Meals - Business lunch, $125 USD",
+  "decision": {
+    "decision": "APPROVED_PARTIALLY",
+    "approved_amount": 75.0,
+    "rejection_reason": "Meal expense exceeds per-meal limit of $75",
+    "policy_article": "meals.md - Business Lunches/Dinners",
+    "escalation_target": null,
+    "flags": [
+      "Over meal limit",
+      "Reduced to $75"
+    ],
+    "message_to_employee": "Thank you for submitting your expense claim. We've approved $75.00 for your business lunch on 2024-12-01. The expense exceeded our per-meal limit of $75, so we've approved the maximum allowed amount. Please contact Finance if you have questions."
+  }
+}

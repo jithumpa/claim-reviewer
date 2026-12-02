@@ -1,0 +1,17 @@
+{
+  "claim_id": "CLM-SAMPLE-006",
+  "claim_summary": "Frank Wilson - Travel - Hotel, $280 USD with pre-approval PA-2024-12-00002",
+  "decision": {
+    "decision": "APPROVED",
+    "approved_amount": 280.0,
+    "rejection_reason": null,
+    "policy_article": "travel.md - Hotels",
+    "escalation_target": null,
+    "flags": [
+      "Pre-approval PA-2024-12-00002 verified",
+      "SF conference travel",
+      "Exceeds standard cap but within pre-approval"
+    ],
+    "message_to_employee": "Your hotel expense has been approved. We've reimbursed $280.00 for your Hilton San Francisco stay on 2024-11-22. Your pre-approval PA-2024-12-00002 for the SF conference authorizes this amount. Payment will be processed within 5 business days."
+  }
+}

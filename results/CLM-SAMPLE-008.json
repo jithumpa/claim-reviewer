@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-SAMPLE-008",
+  "claim_summary": "Henry Thompson - Meals - Team dinner with alcohol, $180 USD",
+  "decision": {
+    "decision": "APPROVED_PARTIALLY",
+    "approved_amount": 135.0,
+    "rejection_reason": "Alcohol reduction applied; meal for 5 people exceeds team meal limit when alcohol included",
+    "policy_article": "meals.md - Internal Team Meals",
+    "escalation_target": null,
+    "flags": [
+      "Alcohol reduction 25%",
+      "5 attendees",
+      "Team celebration dinner",
+      "Reduced from $180 to $135"
+    ],
+    "message_to_employee": "Thank you for submitting your expense claim for the team celebration on 2024-11-26. We've approved $135.00. This was a team dinner for 5 people; we've applied our standard alcohol reduction (25% of total) due to wine being included. The remaining amount is within our team meal policy. Payment will be processed within 5 business days."
+  }
+}

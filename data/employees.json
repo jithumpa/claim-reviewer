@@ -1,0 +1,122 @@
+{
+  "employees": [
+    {
+      "employee_id": "EMP001",
+      "name": "Alice Johnson",
+      "grade": "B",
+      "manager": "Robert Chen",
+      "department": "Engineering",
+      "monthly_cap": 3500,
+      "month_to_date_spend": 450,
+      "pre_approvals": [
+        {
+          "pa_number": "PA-2024-12-00001",
+          "category": "Equipment",
+          "amount": 2500,
+          "issued_date": "2024-11-15",
+          "expires_date": "2025-02-15",
+          "description": "Monitor and peripherals for home office"
+        }
+      ]
+    },
+    {
+      "employee_id": "EMP002",
+      "name": "Bob Martinez",
+      "grade": "D",
+      "manager": "Sarah Williams",
+      "department": "Sales",
+      "monthly_cap": 1500,
+      "month_to_date_spend": 320,
+      "pre_approvals": []
+    },
+    {
+      "employee_id": "EMP003",
+      "name": "Carol Davis",
+      "grade": "C",
+      "manager": "Robert Chen",
+      "department": "Engineering",
+      "monthly_cap": 2500,
+      "month_to_date_spend": 1200,
+      "pre_approvals": []
+    },
+    {
+      "employee_id": "EMP004",
+      "name": "David Park",
+      "grade": "A",
+      "manager": "Jennifer Lopez",
+      "department": "Leadership",
+      "monthly_cap": 5000,
+      "month_to_date_spend": 2300,
+      "pre_approvals": []
+    },
+    {
+      "employee_id": "EMP005",
+      "name": "Emily Chen",
+      "grade": "E",
+      "manager": "Sarah Williams",
+      "department": "Sales",
+      "monthly_cap": 800,
+      "month_to_date_spend": 150,
+      "pre_approvals": []
+    },
+    {
+      "employee_id": "EMP006",
+      "name": "Frank Wilson",
+      "grade": "D",
+      "manager": "Robert Chen",
+      "department": "Engineering",
+      "monthly_cap": 1500,
+      "month_to_date_spend": 800,
+      "pre_approvals": [
+        {
+          "pa_number": "PA-2024-12-00002",
+          "category": "Travel",
+          "amount": 3000,
+          "issued_date": "2024-11-20",
+          "expires_date": "2025-02-20",
+          "description": "Conference travel to San Francisco"
+        }
+      ]
+    },
+    {
+      "employee_id": "EMP007",
+      "name": "Grace Lee",
+      "grade": "C",
+      "manager": "Jennifer Lopez",
+      "department": "Marketing",
+      "monthly_cap": 2500,
+      "month_to_date_spend": 600,
+      "pre_approvals": []
+    },
+    {
+      "employee_id": "EMP008",
+      "name": "Henry Thompson",
+      "grade": "B",
+      "manager": "Robert Chen",
+      "department": "Engineering",
+      "monthly_cap": 3500,
+      "month_to_date_spend": 900,
+      "pre_approvals": []
+    },
+    {
+      "employee_id": "EMP009",
+      "name": "Iris Patel",
+      "grade": "D",
+      "manager": "Sarah Williams",
+      "department": "Operations",
+      "monthly_cap": 1500,
+      "month_to_date_spend": 200,
+      "pre_approvals": []
+    },
+    {
+      "employee_id": "EMP010",
+      "name": "Jack Moore",
+      "grade": "E",
+      "manager": "Jennifer Lopez",
+      "department": "Support",
+      "monthly_cap": 800,
+      "month_to_date_spend": 0,
+      "pre_approvals": []
+    }
+  ]
+}

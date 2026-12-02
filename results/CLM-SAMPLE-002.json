@@ -1,0 +1,17 @@
+{
+  "claim_id": "CLM-SAMPLE-002",
+  "claim_summary": "Bob Martinez - Travel - Delta Airlines, $650 USD",
+  "decision": {
+    "decision": "APPROVED",
+    "approved_amount": 650.0,
+    "rejection_reason": null,
+    "policy_article": "travel.md - Airfare",
+    "escalation_target": null,
+    "flags": [
+      "Economy class",
+      "Booked 20 days in advance",
+      "Within limits"
+    ],
+    "message_to_employee": "Your flight expense has been approved. We've reimbursed $650.00 for your Delta Airlines flight from NYC to LA on 2024-11-28. This was economy class booked in advance, meeting all policy requirements. Payment will be processed within 5 business days."
+  }
+}

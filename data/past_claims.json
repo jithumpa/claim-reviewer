@@ -1,0 +1,88 @@
+{
+  "past_claims": [
+    {
+      "claim_id": "CLM-2024-11-001",
+      "employee_id": "EMP001",
+      "employee_name": "Alice Johnson",
+      "date": "2024-11-05",
+      "category": "Meals",
+      "vendor": "Client Restaurant",
+      "amount": 85.00,
+      "currency": "USD",
+      "decision": "APPROVED_PARTIALLY",
+      "approved_amount": 75.00,
+      "status": "paid",
+      "review_date": "2024-11-06"
+    },
+    {
+      "claim_id": "CLM-2024-11-002",
+      "employee_id": "EMP002",
+      "employee_name": "Bob Martinez",
+      "date": "2024-11-08",
+      "category": "Travel",
+      "vendor": "United Airlines",
+      "amount": 450.00,
+      "currency": "USD",
+      "decision": "APPROVED",
+      "approved_amount": 450.00,
+      "status": "paid",
+      "review_date": "2024-11-09"
+    },
+    {
+      "claim_id": "CLM-2024-11-003",
+      "employee_id": "EMP003",
+      "employee_name": "Carol Davis",
+      "date": "2024-11-12",
+      "category": "Equipment",
+      "vendor": "BestBuy",
+      "amount": 199.99,
+      "currency": "USD",
+      "decision": "APPROVED",
+      "approved_amount": 199.99,
+      "status": "paid",
+      "review_date": "2024-11-13"
+    },
+    {
+      "claim_id": "CLM-2024-11-004",
+      "employee_id": "EMP004",
+      "employee_name": "David Park",
+      "date": "2024-11-15",
+      "category": "Professional Development",
+      "vendor": "Coursera",
+      "amount": 299.00,
+      "currency": "USD",
+      "decision": "APPROVED",
+      "approved_amount": 299.00,
+      "status": "paid",
+      "review_date": "2024-11-16"
+    },
+    {
+      "claim_id": "CLM-2024-11-005",
+      "employee_id": "EMP005",
+      "employee_name": "Emily Chen",
+      "date": "2024-11-18",
+      "category": "Meals",
+      "vendor": "Coffee Shop",
+      "amount": 12.50,
+      "currency": "USD",
+      "decision": "APPROVED",
+      "approved_amount": 12.50,
+      "status": "paid",
+      "review_date": "2024-11-19"
+    },
+    {
+      "claim_id": "CLM-2024-10-001",
+      "employee_id": "EMP001",
+      "employee_name": "Alice Johnson",
+      "date": "2024-10-20",
+      "category": "Travel",
+      "vendor": "Marriott",
+      "amount": 180.00,
+      "currency": "USD",
+      "decision": "APPROVED",
+      "approved_amount": 180.00,
+      "status": "paid",
+      "review_date": "2024-10-21"
+    }
+  ]
+}

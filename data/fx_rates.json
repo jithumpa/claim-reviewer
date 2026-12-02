@@ -1,0 +1,16 @@
+{
+  "base_currency": "USD",
+  "last_updated": "2024-12-01",
+  "rates": {
+    "USD": 1.0,
+    "EUR": 1.08,
+    "GBP": 1.27,
+    "JPY": 0.0068,
+    "CAD": 0.73,
+    "AUD": 0.65,
+    "CHF": 1.14,
+    "INR": 0.0119,
+    "MXN": 0.058
+  },
+  "note": "All rates are USD equivalent per 1 unit of foreign currency"
+}

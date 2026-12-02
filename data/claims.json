@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "employee_name": "Alice Johnson",
+      "expense_date": "2024-12-01",
+      "category": "Meals",
+      "vendor": "Client Steakhouse",
+      "amount": 125.00,
+      "currency": "USD",
+      "receipt_attached": true,
+      "pre_approval_number": null,
+      "description": "Business lunch with tech lead from partner company discussing Q1 roadmap. Attendees: 2 people."
+    },
+    {
+      "employee_name": "Bob Martinez",
+      "expense_date": "2024-11-28",
+      "category": "Travel",
+      "vendor": "Delta Airlines",
+      "amount": 650.00,
+      "currency": "USD",
+      "receipt_attached": true,
+      "pre_approval_number": null,
+      "description": "Flight NYC to LA for client presentation. Economy class, booked 20 days in advance."
+    },
+    {
+      "employee_name": "Carol Davis",
+      "expense_date": "2024-11-25",
+      "category": "Equipment",
+      "vendor": "Dell",
+      "amount": 1800.00,
+      "currency": "USD",
+      "receipt_attached": true,
+      "pre_approval_number": null,
+      "description": "Laptop for home office work. Required for development tasks and remote meetings."
+    },
+    {
+      "employee_name": "David Park",
+      "expense_date": "2024-11-20",
+      "category": "Professional Development",
+      "vendor": "AWS Training",
+      "amount": 599.00,
+      "currency": "USD",
+      "receipt_attached": true,
+      "pre_approval_number": null,
+      "description": "Advanced AWS solutions architect certification course. 2-day hands-on training."
+    },
+    {
+      "employee_name": "Emily Chen",
+      "expense_date": "2024-11-29",
+      "category": "Meals",
+      "vendor": "Coffee & Pastry",
+      "amount": 8.50,
+      "currency": "USD",
+      "receipt_attached": false,
+      "pre_approval_number": null,
+      "description": "Coffee and pastry during morning client call. Regular vendor for team breaks."
+    },
+    {
+      "employee_name": "Frank Wilson",
+      "expense_date": "2024-11-22",
+      "category": "Travel",
+      "vendor": "Hilton San Francisco",
+      "amount": 280.00,
+      "currency": "USD",
+      "receipt_attached": true,
+      "pre_approval_number": "PA-2024-12-00002",
+      "description": "Hotel during SF conference. Pre-approval PA-2024-12-00002 obtained for conference travel."
+    },
+    {
+      "employee_name": "Grace Lee",
+      "expense_date": "2024-11-15",
+      "category": "Equipment",
+      "vendor": "IKEA",
+      "amount": 450.00,
+      "currency": "EUR",
+      "receipt_attached": true,
+      "pre_approval_number": null,
+      "description": "Ergonomic office chair purchased in Germany during client visit. Receipt in euros."
+    },
+    {
+      "employee_name": "Henry Thompson",
+      "expense_date": "2024-11-26",
+      "category": "Meals",
+      "vendor": "Italian Restaurant",
+      "amount": 180.00,
+      "currency": "USD",
+      "receipt_attached": true,
+      "pre_approval_number": null,
+      "description": "Team dinner - celebration for project milestone. 5 people attended. Includes wine."
+    },
+    {
+      "employee_name": "Unknown Employee",
+      "expense_date": "2024-11-30",
+      "category": "Meals",
+      "vendor": "Local Deli",
+      "amount": 15.00,
+      "currency": "USD",
+      "receipt_attached": false,
+      "pre_approval_number": null,
+      "description": "Lunch expense. Quick business meal."
+    },
+    {
+      "employee_name": "Iris Patel",
+      "expense_date": "2024-11-28",
+      "category": "Meals",
+      "vendor": "Client Restaurant",
+      "amount": 125.00,
+      "currency": "USD",
+      "receipt_attached": true,
+      "pre_approval_number": null,
+      "description": "Business lunch same vendor as EMP001 on Nov 28. Similar amount and venue."
+    }
+  ]
+}

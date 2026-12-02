@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-SAMPLE-007",
+  "claim_summary": "Grace Lee - Equipment - Ergonomic Chair, \u20ac450 EUR (~$486 USD)",
+  "decision": {
+    "decision": "APPROVED",
+    "approved_amount": 486.0,
+    "rejection_reason": null,
+    "policy_article": "equipment.md - Furniture & currency.md",
+    "escalation_target": null,
+    "flags": [
+      "Foreign currency converted",
+      "EUR 450 \u00d7 1.08 = $486.00",
+      "Ergonomic chair",
+      "Within furniture limit"
+    ],
+    "message_to_employee": "Your equipment expense has been approved. We've reimbursed $486.00 for an ergonomic office chair purchased in Germany on 2024-11-15 (\u20ac450 converted at current rate). This supports your home office setup and is within our limit. Payment will be processed within 5 business days."
+  }
+}

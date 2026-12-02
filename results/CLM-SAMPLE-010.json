@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-SAMPLE-010",
+  "claim_summary": "Iris Patel - Meals - Business lunch, $125 USD",
+  "decision": {
+    "decision": "APPROVED_PARTIALLY",
+    "approved_amount": 75.0,
+    "rejection_reason": "Same vendor, similar amount within 24 hours - possible duplicate. Reduced to per-meal limit.",
+    "policy_article": "meals.md & expense_policy.md - Duplicate Detection",
+    "escalation_target": "Iris Patel's Manager",
+    "flags": [
+      "Potential duplicate flagged",
+      "Same vendor as EMP001 on Nov 28",
+      "Similar amount",
+      "Escalated for review",
+      "Reduced to $75 meal limit"
+    ],
+    "message_to_employee": "We've received your meal expense claim for $125.00 on 2024-11-28. We noticed a similar claim from the same vendor around the same time, so we've approved $75.00 pending verification that this isn't a duplicate. Your manager has been notified. Please contact Finance if you have questions about this."
+  }
+}

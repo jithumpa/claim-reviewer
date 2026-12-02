@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-SAMPLE-004",
+  "claim_summary": "David Park - Professional Development - AWS Training, $599 USD",
+  "decision": {
+    "decision": "APPROVED",
+    "approved_amount": 599.0,
+    "rejection_reason": null,
+    "policy_article": "professional_development.md - Certifications",
+    "escalation_target": null,
+    "flags": [
+      "Within limit",
+      "Job-relevant certification"
+    ],
+    "message_to_employee": "Your professional development expense has been approved. We've reimbursed $599.00 for AWS Solutions Architect certification training on 2024-11-20. This supports your career development and is within our annual limit. Payment will be processed within 5 business days."
+  }
+}

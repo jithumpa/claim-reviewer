@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-SAMPLE-009",
+  "claim_summary": "Unknown Employee - Meals - Local Deli, $15 USD",
+  "decision": {
+    "decision": "REJECTED",
+    "approved_amount": 0.0,
+    "rejection_reason": "Employee 'Unknown Employee' not found in company directory",
+    "policy_article": "expense_policy.md - Hard Stop: Unknown Employee",
+    "escalation_target": "Finance Manager",
+    "flags": [
+      "HARD STOP: Unknown employee",
+      "Cannot process claim"
+    ],
+    "message_to_employee": "We're unable to process your claim. We don't have a record of an employee with that name in our directory. Please verify your name matches your employee record exactly. Contact Finance if you need assistance."
+  }
+}
