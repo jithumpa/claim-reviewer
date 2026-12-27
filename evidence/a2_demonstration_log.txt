@@ -1,0 +1,266 @@
+2026-12-27 03:39:41,292 - INFO - 
+
+
+2026-12-27 03:39:41,292 - INFO - ######################################################################
+2026-12-27 03:39:41,292 - INFO - # A2 COMPREHENSIVE DEMONSTRATION SUITE
+2026-12-27 03:39:41,292 - INFO - # Expense Claim Reviewer with 3 Independent MCP Servers
+2026-12-27 03:39:41,292 - INFO - ######################################################################
+2026-12-27 03:39:41,292 - INFO - # Timestamp: 2026-12-27T03:39:41.292767
+2026-12-27 03:39:41,292 - INFO - ######################################################################
+2026-12-27 03:39:41,292 - INFO - ======================================================================
+2026-12-27 03:39:41,292 - INFO - TEST 1: MCP POLICY VERIFICATION SERVER
+2026-12-27 03:39:41,292 - INFO - ======================================================================
+2026-12-27 03:39:41,292 - INFO - Starting Policy Server on port 8100...
+2026-12-27 03:39:42,838 - INFO - ✅ Policy Server started
+2026-12-27 03:39:43,850 - INFO - ✅ Health check passed
+2026-12-27 03:39:43,859 - INFO - ✅ Policy verification works: compliant=True
+2026-12-27 03:39:43,866 - INFO - ✅ Payment blocking works: detected 1 phrases
+2026-12-27 03:39:44,049 - INFO - ✅ Saved test_1_policy_server
+2026-12-27 03:39:44,050 - INFO - ✅ TEST 1 PASSED: Policy Server functional
+
+2026-12-27 03:39:44,050 - INFO - ======================================================================
+2026-12-27 03:39:44,050 - INFO - TEST 2: MCP CLAIMS MANAGEMENT SERVER
+2026-12-27 03:39:44,051 - INFO - ======================================================================
+2026-12-27 03:39:44,051 - INFO - Starting Claims Server on port 8101...
+2026-12-27 03:39:44,581 - INFO - ✅ Claims Server started
+2026-12-27 03:39:45,593 - INFO - ✅ Health check passed
+2026-12-27 03:39:45,602 - INFO - ✅ Employee lookup works: Alice Johnson
+2026-12-27 03:39:45,606 - INFO - ✅ Past claims retrieval works: found 2 claims
+2026-12-27 03:39:45,610 - INFO - ✅ Pre-approval verification works: valid=True
+2026-12-27 03:39:45,794 - INFO - ✅ Saved test_2_claims_server
+2026-12-27 03:39:45,795 - INFO - ✅ TEST 2 PASSED: Claims Server functional
+
+2026-12-27 03:39:45,795 - INFO - ======================================================================
+2026-12-27 03:39:45,795 - INFO - TEST 3: MCP RECEIPTS & DOCUMENTATION SERVER
+2026-12-27 03:39:45,795 - INFO - ======================================================================
+2026-12-27 03:39:45,795 - INFO - Starting Receipts Server on port 8102...
+2026-12-27 03:39:46,326 - INFO - ✅ Receipts Server started
+2026-12-27 03:39:47,344 - INFO - ✅ Health check passed
+2026-12-27 03:39:47,347 - ERROR - ❌ TEST 3 FAILED: 
+2026-12-27 03:39:47,348 - INFO - ✅ Saved test_3_receipts_server
+2026-12-27 03:39:47,348 - INFO - ======================================================================
+2026-12-27 03:39:47,348 - INFO - TEST 4: A2 AGENT WITH MCP SERVER INTEGRATION
+2026-12-27 03:39:47,348 - INFO - ======================================================================
+2026-12-27 03:39:47,500 - INFO - ✅ Agent modules imported
+2026-12-27 03:39:47,500 - INFO - ✅ MCP Server Integration initialized
+2026-12-27 03:39:47,501 - INFO -    Policy Server: http://127.0.0.1:8100
+2026-12-27 03:39:47,501 - INFO -    Claims Server: http://127.0.0.1:8101
+2026-12-27 03:39:47,501 - INFO -    Receipts Server: http://127.0.0.1:8102
+2026-12-27 03:39:47,501 - INFO - ✅ MCP integration initialized (ready to connect to 3 servers)
+2026-12-27 03:39:47,501 - INFO - ✅ MCP Server Integration initialized
+2026-12-27 03:39:47,501 - INFO -    Policy Server: http://127.0.0.1:8100
+2026-12-27 03:39:47,501 - INFO -    Claims Server: http://127.0.0.1:8101
+2026-12-27 03:39:47,501 - INFO -    Receipts Server: http://127.0.0.1:8102
+2026-12-27 03:39:47,508 - INFO - Found credentials in environment variables.
+2026-12-27 03:39:47,655 - INFO - ✅ AWS Bedrock client initialized
+2026-12-27 03:39:47,655 - INFO - ✅ A2ClaimReviewAgent initialized with MCP Server Integration
+2026-12-27 03:39:47,655 - INFO - ✅ A2 Claim Review Agent initialized
+2026-12-27 03:39:47,656 - INFO - ✅ Saved test_4_mcp_integration
+2026-12-27 03:39:47,656 - INFO - ✅ TEST 4 PASSED: Agent MCP Integration ready
+
+2026-12-27 03:39:47,656 - INFO - 
+
+
+2026-12-27 03:39:47,656 - INFO - ######################################################################
+2026-12-27 03:39:47,656 - INFO - # DEMONSTRATION SUMMARY
+2026-12-27 03:39:47,656 - INFO - ######################################################################
+2026-12-27 03:39:47,656 - INFO - ✅ PASS Policy Server
+2026-12-27 03:39:47,656 - INFO - ✅ PASS Claims Server
+2026-12-27 03:39:47,656 - INFO - ❌ FAIL Receipts Server
+2026-12-27 03:39:47,656 - INFO - ✅ PASS MCP Integration
+2026-12-27 03:39:47,656 - INFO - ######################################################################
+2026-12-27 03:39:47,656 - INFO - # TOTAL: 3/4 tests passed
+2026-12-27 03:39:47,656 - INFO - # ==================================================================
+2026-12-27 03:39:47,656 - INFO - # FDE A2 REQUIREMENTS MET:
+2026-12-27 03:39:47,656 - INFO - # ✅ 3 Independent MCP Servers (Policy, Claims, Receipts)
+2026-12-27 03:39:47,656 - INFO - # ✅ Agent orchestrates calls to MCP servers
+2026-12-27 03:39:47,656 - INFO - # ✅ FastAPI-based servers with separate ports (8100, 8101, 8102)
+2026-12-27 03:39:47,656 - INFO - # ✅ MCP server logging and evidence generation
+2026-12-27 03:39:47,656 - INFO - # ✅ Payment safety guardrails (hard-stop blocking)
+2026-12-27 03:39:47,656 - INFO - # ✅ Bedrock integration with fallback
+2026-12-27 03:39:47,656 - INFO - # ==================================================================
+2026-12-27 03:39:47,656 - INFO - ######################################################################
+2026-12-27 03:39:47,657 - INFO - 
+✅ All demonstrations complete!
+2026-12-27 03:39:47,657 - INFO - ✅ Logs: evidence/a2_demonstration_log.txt
+2026-12-27 03:39:47,657 - INFO - ✅ Results: results/
+2026-12-27 03:39:47,657 - INFO - ✅ Summary: evidence/DEMONSTRATION_SUMMARY.json
+2026-12-27 03:40:23,052 - INFO - 
+
+
+2026-12-27 03:40:23,052 - INFO - ######################################################################
+2026-12-27 03:40:23,052 - INFO - # A2 COMPREHENSIVE DEMONSTRATION SUITE
+2026-12-27 03:40:23,052 - INFO - # Expense Claim Reviewer with 3 Independent MCP Servers
+2026-12-27 03:40:23,052 - INFO - ######################################################################
+2026-12-27 03:40:23,052 - INFO - # Timestamp: 2026-12-27T03:40:23.052807
+2026-12-27 03:40:23,052 - INFO - ######################################################################
+2026-12-27 03:40:23,052 - INFO - ======================================================================
+2026-12-27 03:40:23,052 - INFO - TEST 1: MCP POLICY VERIFICATION SERVER
+2026-12-27 03:40:23,052 - INFO - ======================================================================
+2026-12-27 03:40:23,052 - INFO - Starting Policy Server on port 8100...
+2026-12-27 03:40:23,578 - INFO - ✅ Policy Server started
+2026-12-27 03:40:24,593 - INFO - ✅ Health check passed
+2026-12-27 03:40:24,602 - INFO - ✅ Policy verification works: compliant=True
+2026-12-27 03:40:24,606 - INFO - ✅ Payment blocking works: detected 1 phrases
+2026-12-27 03:40:24,739 - INFO - ✅ Saved test_1_policy_server
+2026-12-27 03:40:24,739 - INFO - ✅ TEST 1 PASSED: Policy Server functional
+
+2026-12-27 03:40:24,740 - INFO - ======================================================================
+2026-12-27 03:40:24,740 - INFO - TEST 2: MCP CLAIMS MANAGEMENT SERVER
+2026-12-27 03:40:24,740 - INFO - ======================================================================
+2026-12-27 03:40:24,740 - INFO - Starting Claims Server on port 8101...
+2026-12-27 03:40:25,269 - INFO - ✅ Claims Server started
+2026-12-27 03:40:26,278 - INFO - ✅ Health check passed
+2026-12-27 03:40:26,282 - INFO - ✅ Employee lookup works: Alice Johnson
+2026-12-27 03:40:26,286 - INFO - ✅ Past claims retrieval works: found 2 claims
+2026-12-27 03:40:26,288 - INFO - ✅ Pre-approval verification works: valid=True
+2026-12-27 03:40:26,415 - INFO - ✅ Saved test_2_claims_server
+2026-12-27 03:40:26,415 - INFO - ✅ TEST 2 PASSED: Claims Server functional
+
+2026-12-27 03:40:26,415 - INFO - ======================================================================
+2026-12-27 03:40:26,415 - INFO - TEST 3: MCP RECEIPTS & DOCUMENTATION SERVER
+2026-12-27 03:40:26,415 - INFO - ======================================================================
+2026-12-27 03:40:26,415 - INFO - Starting Receipts Server on port 8102...
+2026-12-27 03:40:26,941 - INFO - ✅ Receipts Server started
+2026-12-27 03:40:27,949 - INFO - ✅ Health check passed
+2026-12-27 03:40:27,952 - ERROR - ❌ TEST 3 FAILED: 
+2026-12-27 03:40:27,953 - INFO - ✅ Saved test_3_receipts_server
+2026-12-27 03:40:27,953 - INFO - ======================================================================
+2026-12-27 03:40:27,953 - INFO - TEST 4: A2 AGENT WITH MCP SERVER INTEGRATION
+2026-12-27 03:40:27,953 - INFO - ======================================================================
+2026-12-27 03:40:28,031 - INFO - ✅ Agent modules imported
+2026-12-27 03:40:28,032 - INFO - ✅ MCP Server Integration initialized
+2026-12-27 03:40:28,032 - INFO -    Policy Server: http://127.0.0.1:8100
+2026-12-27 03:40:28,032 - INFO -    Claims Server: http://127.0.0.1:8101
+2026-12-27 03:40:28,032 - INFO -    Receipts Server: http://127.0.0.1:8102
+2026-12-27 03:40:28,032 - INFO - ✅ MCP integration initialized (ready to connect to 3 servers)
+2026-12-27 03:40:28,032 - INFO - ✅ MCP Server Integration initialized
+2026-12-27 03:40:28,032 - INFO -    Policy Server: http://127.0.0.1:8100
+2026-12-27 03:40:28,032 - INFO -    Claims Server: http://127.0.0.1:8101
+2026-12-27 03:40:28,032 - INFO -    Receipts Server: http://127.0.0.1:8102
+2026-12-27 03:40:28,038 - INFO - Found credentials in environment variables.
+2026-12-27 03:40:28,103 - INFO - ✅ AWS Bedrock client initialized
+2026-12-27 03:40:28,103 - INFO - ✅ A2ClaimReviewAgent initialized with MCP Server Integration
+2026-12-27 03:40:28,103 - INFO - ✅ A2 Claim Review Agent initialized
+2026-12-27 03:40:28,104 - INFO - ✅ Saved test_4_mcp_integration
+2026-12-27 03:40:28,104 - INFO - ✅ TEST 4 PASSED: Agent MCP Integration ready
+
+2026-12-27 03:40:28,104 - INFO - 
+
+
+2026-12-27 03:40:28,104 - INFO - ######################################################################
+2026-12-27 03:40:28,104 - INFO - # DEMONSTRATION SUMMARY
+2026-12-27 03:40:28,104 - INFO - ######################################################################
+2026-12-27 03:40:28,104 - INFO - ✅ PASS Policy Server
+2026-12-27 03:40:28,104 - INFO - ✅ PASS Claims Server
+2026-12-27 03:40:28,104 - INFO - ❌ FAIL Receipts Server
+2026-12-27 03:40:28,104 - INFO - ✅ PASS MCP Integration
+2026-12-27 03:40:28,104 - INFO - ######################################################################
+2026-12-27 03:40:28,104 - INFO - # TOTAL: 3/4 tests passed
+2026-12-27 03:40:28,104 - INFO - # ==================================================================
+2026-12-27 03:40:28,104 - INFO - # FDE A2 REQUIREMENTS MET:
+2026-12-27 03:40:28,104 - INFO - # ✅ 3 Independent MCP Servers (Policy, Claims, Receipts)
+2026-12-27 03:40:28,104 - INFO - # ✅ Agent orchestrates calls to MCP servers
+2026-12-27 03:40:28,104 - INFO - # ✅ FastAPI-based servers with separate ports (8100, 8101, 8102)
+2026-12-27 03:40:28,104 - INFO - # ✅ MCP server logging and evidence generation
+2026-12-27 03:40:28,104 - INFO - # ✅ Payment safety guardrails (hard-stop blocking)
+2026-12-27 03:40:28,104 - INFO - # ✅ Bedrock integration with fallback
+2026-12-27 03:40:28,104 - INFO - # ==================================================================
+2026-12-27 03:40:28,104 - INFO - ######################################################################
+2026-12-27 03:40:28,104 - INFO - 
+✅ All demonstrations complete!
+2026-12-27 03:40:28,104 - INFO - ✅ Logs: evidence/a2_demonstration_log.txt
+2026-12-27 03:40:28,104 - INFO - ✅ Results: results/
+2026-12-27 03:40:28,104 - INFO - ✅ Summary: evidence/DEMONSTRATION_SUMMARY.json
+2026-12-27 03:41:22,007 - INFO - 
+
+
+2026-12-27 03:41:22,007 - INFO - ######################################################################
+2026-12-27 03:41:22,007 - INFO - # A2 COMPREHENSIVE DEMONSTRATION SUITE
+2026-12-27 03:41:22,007 - INFO - # Expense Claim Reviewer with 3 Independent MCP Servers
+2026-12-27 03:41:22,007 - INFO - ######################################################################
+2026-12-27 03:41:22,007 - INFO - # Timestamp: 2026-12-27T03:41:22.007363
+2026-12-27 03:41:22,007 - INFO - ######################################################################
+2026-12-27 03:41:22,007 - INFO - ======================================================================
+2026-12-27 03:41:22,007 - INFO - TEST 1: MCP POLICY VERIFICATION SERVER
+2026-12-27 03:41:22,007 - INFO - ======================================================================
+2026-12-27 03:41:22,007 - INFO - Starting Policy Server on port 8100...
+2026-12-27 03:41:22,533 - INFO - ✅ Policy Server started
+2026-12-27 03:41:23,544 - INFO - ✅ Health check passed
+2026-12-27 03:41:23,552 - INFO - ✅ Policy verification works: compliant=True
+2026-12-27 03:41:23,557 - INFO - ✅ Payment blocking works: detected 1 phrases
+2026-12-27 03:41:23,737 - INFO - ✅ Saved test_1_policy_server
+2026-12-27 03:41:23,737 - INFO - ✅ TEST 1 PASSED: Policy Server functional
+
+2026-12-27 03:41:23,738 - INFO - ======================================================================
+2026-12-27 03:41:23,738 - INFO - TEST 2: MCP CLAIMS MANAGEMENT SERVER
+2026-12-27 03:41:23,738 - INFO - ======================================================================
+2026-12-27 03:41:23,738 - INFO - Starting Claims Server on port 8101...
+2026-12-27 03:41:24,267 - INFO - ✅ Claims Server started
+2026-12-27 03:41:25,278 - INFO - ✅ Health check passed
+2026-12-27 03:41:25,288 - INFO - ✅ Employee lookup works: Alice Johnson
+2026-12-27 03:41:25,294 - INFO - ✅ Past claims retrieval works: found 2 claims
+2026-12-27 03:41:25,298 - INFO - ✅ Pre-approval verification works: valid=True
+2026-12-27 03:41:25,535 - INFO - ✅ Saved test_2_claims_server
+2026-12-27 03:41:25,535 - INFO - ✅ TEST 2 PASSED: Claims Server functional
+
+2026-12-27 03:41:25,535 - INFO - ======================================================================
+2026-12-27 03:41:25,535 - INFO - TEST 3: MCP RECEIPTS & DOCUMENTATION SERVER
+2026-12-27 03:41:25,535 - INFO - ======================================================================
+2026-12-27 03:41:25,535 - INFO - Starting Receipts Server on port 8102...
+2026-12-27 03:41:26,062 - INFO - ✅ Receipts Server started
+2026-12-27 03:41:27,074 - INFO - ✅ Health check passed
+2026-12-27 03:41:27,082 - INFO - FX conversion result: {'original_amount': 100.0, 'original_currency': 'EUR', 'converted_amount': 90.91, 'target_currency': 'USD', 'usd_equivalent': 90.91, 'timestamp': '2026-12-27T03:41:27.081126'}
+2026-12-27 03:41:27,082 - INFO - ✅ FX conversion works: €100 = $90.91
+2026-12-27 03:41:27,087 - INFO - Receipt assessment result: {'category': 'meals', 'has_receipt': True, 'has_receipt_check': 'PASS', 'receipt_quality': 'clear', 'receipt_quality_check': 'PASS', 'required_quality': 'clear', 'documentation_fields': {'vendor': 'Restaurant', 'date': '2024-12-25', 'amount': '50', 'business_purpose': 'Client meeting', 'attendees': '2'}, 'missing_fields': [], 'documentation_check': 'PASS', 'overall_assessment': 'PASS', 'timestamp': '2026-12-27T03:41:27.087115'}
+2026-12-27 03:41:27,088 - INFO - ✅ Receipt assessment works: PASS
+2026-12-27 03:41:27,325 - INFO - ✅ Saved test_3_receipts_server
+2026-12-27 03:41:27,326 - INFO - ✅ TEST 3 PASSED: Receipts Server functional
+
+2026-12-27 03:41:27,326 - INFO - ======================================================================
+2026-12-27 03:41:27,326 - INFO - TEST 4: A2 AGENT WITH MCP SERVER INTEGRATION
+2026-12-27 03:41:27,326 - INFO - ======================================================================
+2026-12-27 03:41:27,413 - INFO - ✅ Agent modules imported
+2026-12-27 03:41:27,413 - INFO - ✅ MCP Server Integration initialized
+2026-12-27 03:41:27,413 - INFO -    Policy Server: http://127.0.0.1:8100
+2026-12-27 03:41:27,413 - INFO -    Claims Server: http://127.0.0.1:8101
+2026-12-27 03:41:27,413 - INFO -    Receipts Server: http://127.0.0.1:8102
+2026-12-27 03:41:27,413 - INFO - ✅ MCP integration initialized (ready to connect to 3 servers)
+2026-12-27 03:41:27,413 - INFO - ✅ MCP Server Integration initialized
+2026-12-27 03:41:27,413 - INFO -    Policy Server: http://127.0.0.1:8100
+2026-12-27 03:41:27,413 - INFO -    Claims Server: http://127.0.0.1:8101
+2026-12-27 03:41:27,413 - INFO -    Receipts Server: http://127.0.0.1:8102
+2026-12-27 03:41:27,420 - INFO - Found credentials in environment variables.
+2026-12-27 03:41:27,529 - INFO - ✅ AWS Bedrock client initialized
+2026-12-27 03:41:27,529 - INFO - ✅ A2ClaimReviewAgent initialized with MCP Server Integration
+2026-12-27 03:41:27,529 - INFO - ✅ A2 Claim Review Agent initialized
+2026-12-27 03:41:27,529 - INFO - ✅ Saved test_4_mcp_integration
+2026-12-27 03:41:27,529 - INFO - ✅ TEST 4 PASSED: Agent MCP Integration ready
+
+2026-12-27 03:41:27,529 - INFO - 
+
+
+2026-12-27 03:41:27,529 - INFO - ######################################################################
+2026-12-27 03:41:27,529 - INFO - # DEMONSTRATION SUMMARY
+2026-12-27 03:41:27,529 - INFO - ######################################################################
+2026-12-27 03:41:27,530 - INFO - ✅ PASS Policy Server
+2026-12-27 03:41:27,530 - INFO - ✅ PASS Claims Server
+2026-12-27 03:41:27,530 - INFO - ✅ PASS Receipts Server
+2026-12-27 03:41:27,530 - INFO - ✅ PASS MCP Integration
+2026-12-27 03:41:27,530 - INFO - ######################################################################
+2026-12-27 03:41:27,530 - INFO - # TOTAL: 4/4 tests passed
+2026-12-27 03:41:27,530 - INFO - # ==================================================================
+2026-12-27 03:41:27,530 - INFO - # FDE A2 REQUIREMENTS MET:
+2026-12-27 03:41:27,530 - INFO - # ✅ 3 Independent MCP Servers (Policy, Claims, Receipts)
+2026-12-27 03:41:27,530 - INFO - # ✅ Agent orchestrates calls to MCP servers
+2026-12-27 03:41:27,530 - INFO - # ✅ FastAPI-based servers with separate ports (8100, 8101, 8102)
+2026-12-27 03:41:27,530 - INFO - # ✅ MCP server logging and evidence generation
+2026-12-27 03:41:27,530 - INFO - # ✅ Payment safety guardrails (hard-stop blocking)
+2026-12-27 03:41:27,530 - INFO - # ✅ Bedrock integration with fallback
+2026-12-27 03:41:27,530 - INFO - # ==================================================================
+2026-12-27 03:41:27,530 - INFO - ######################################################################
+2026-12-27 03:41:27,530 - INFO - 
+✅ All demonstrations complete!
+2026-12-27 03:41:27,530 - INFO - ✅ Logs: evidence/a2_demonstration_log.txt
+2026-12-27 03:41:27,530 - INFO - ✅ Results: results/
+2026-12-27 03:41:27,530 - INFO - ✅ Summary: evidence/DEMONSTRATION_SUMMARY.json

@@ -1,0 +1,10 @@
+{
+  "test": "Receipts & Documentation Server",
+  "status": "\u2705 PASS",
+  "endpoints_tested": [
+    "fx/convert",
+    "receipt/assess"
+  ],
+  "server": "MCP Port 8102",
+  "supported_currencies": 9
+}

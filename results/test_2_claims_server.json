@@ -1,0 +1,11 @@
+{
+  "test": "Claims Management Server",
+  "status": "\u2705 PASS",
+  "endpoints_tested": [
+    "employee/lookup",
+    "employee/past-claims",
+    "preapproval/verify"
+  ],
+  "server": "MCP Port 8101",
+  "employees_in_system": 5
+}

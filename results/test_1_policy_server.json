@@ -1,0 +1,10 @@
+{
+  "test": "Policy Verification Server",
+  "status": "\u2705 PASS",
+  "endpoints_tested": [
+    "health",
+    "policy/verify",
+    "policy/check-payment-language"
+  ],
+  "server": "MCP Port 8100"
+}
