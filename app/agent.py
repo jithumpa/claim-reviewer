@@ -256,8 +256,20 @@ Your recommendations help management make final decisions but are not binding.""
         
         return ". ".join(result)
 
-    def review_claim(self, claim_data: Dict[str, Any]) -> str:
-        """Review an expense claim using Bedrock Converse API."""
+    def review_claim(
+        self, 
+        claim_data: Dict[str, Any],
+        pre_tool_hook: Optional[callable] = None,
+        post_tool_hook: Optional[callable] = None
+    ) -> str:
+        """
+        Review an expense claim using Bedrock Converse API with optional hooks.
+        
+        Args:
+            claim_data: Expense claim to review
+            pre_tool_hook: Pre-tool execution hook for permissions/validation
+            post_tool_hook: Post-tool execution hook for result transformation
+        """
         claim_summary = f"""
 Employee: {claim_data.get('employee_name', 'Unknown')}
 Category: {claim_data.get('category', 'Unknown')}
@@ -299,7 +311,7 @@ Please review this claim and provide a recommendation."""
                     return "No recommendation generated"
                 
                 elif stop_reason == "tool_use":
-                    # Process tool calls
+                    # Process tool calls with hooks
                     response_content = response.get("output", {}).get("message", {}).get("content", [])
                     tool_results = []
                     
@@ -310,7 +322,24 @@ Please review this claim and provide a recommendation."""
                             tool_input = tool_use.get("input", {})
                             tool_use_id = tool_use.get("toolUseId", "")
                             
+                            # Pre-tool hook: Validate before execution
+                            if pre_tool_hook:
+                                should_proceed = pre_tool_hook(tool_name, tool_input)
+                                if not should_proceed:
+                                    logger.warning(f"Pre-tool hook blocked: {tool_name}")
+                                    tool_results.append({
+                                        "toolUseId": tool_use_id,
+                                        "content": f"Tool blocked by policy: {tool_name}"
+                                    })
+                                    continue
+                            
+                            # Execute tool
                             result = self.process_tool_call(tool_name, tool_input)
+                            
+                            # Post-tool hook: Transform result if needed
+                            if post_tool_hook:
+                                result = post_tool_hook(tool_name, tool_input, result)
+                            
                             tool_results.append({"toolUseId": tool_use_id, "content": result})
                     
                     # Add assistant response to messages
