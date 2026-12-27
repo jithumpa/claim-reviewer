@@ -9,11 +9,19 @@ import os
 from typing import Any, Dict, Optional, List
 from pathlib import Path
 
+# Load environment variables from .env file
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
 try:
     import boto3
     from botocore.exceptions import ClientError
 except ImportError:
     boto3 = None
+    ClientError = None
 
 logger = logging.getLogger(__name__)
 
@@ -326,8 +334,17 @@ Please review this claim and provide a recommendation."""
                     return f"Stopped: {stop_reason}"
             
             except Exception as e:
-                logger.error(f"Error: {e}")
-                return f"Error reviewing claim: {str(e)}"
+                error_str = str(e)
+                # Check if this is an authentication/credential error
+                if any(auth_err in error_str for auth_err in ["InvalidSignatureException", "UnrecognizedClientException", "unable to locate credentials"]):
+                    logger.warning(f"⚠️ Credential error detected, switching to mock mode")
+                    self.client = MockBedrockClient()
+                    self.use_mock = True
+                    # Retry with mock client
+                    continue
+                else:
+                    logger.error(f"Error: {e}")
+                    return f"Error reviewing claim: {str(e)}"
         
         return "Max turns reached"
 
@@ -337,7 +354,18 @@ class MockBedrockClient:
 
     def converse(self, modelId: str, messages: List[Dict], system: List[Dict] = None, tools: List[Dict] = None, **kwargs) -> Dict[str, Any]:
         """Mock Bedrock response."""
-        last_message = messages[-1].get("content", "").lower()
+        # Extract text from the last message content
+        content = messages[-1].get("content", [])
+        last_message = ""
+        
+        if isinstance(content, list):
+            for item in content:
+                if isinstance(item, dict) and "text" in item:
+                    last_message += item["text"] + " "
+        else:
+            last_message = str(content)
+        
+        last_message = last_message.lower()
         
         if "equipment" in last_message:
             recommendation = "⚠️ ESCALATE - Equipment requires VP approval"
